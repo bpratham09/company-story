@@ -1,0 +1,11 @@
+{
+    "name": "company-story",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Turns a company's registrar filings into a story a business owner can read in a minute.",
+    "scripts": {
+        "start": "npx --yes serve .",
+        "test": "node --test tests/*.test.js"
+    }
+}

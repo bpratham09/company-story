@@ -1,0 +1,42 @@
+company	Tarangini Packaging Private Limited
+headline	Sales grew from ₹18.4 lakh to ₹11.25 crore in eight years
+year	2016-17	as-filed	1840000	18,40,000	1840000	-310000	1840000
+year	2017-18	as-filed	96.4	96.4	9640000	410000	9640000
+year	2018-19	as-filed	214.7	214.7	21470000	1820000	21470000
+year	2019-20	as-filed	198.3	198.3	19830000	-2260000	19830000
+year	2020-21	missing	0	-	0	0	0
+year	2021-22	revised	402.9	402.9	41290000	2980000	41290000
+year	2022-23	as-filed	6.38	6.38	63800000	5400000	63800000
+year	2023-24	our-reading	8.91	8.91	89100000	7700000	891000
+year	2024-25	as-filed	1124.6	1,124.6	112460000	10230000	112460000
+filing	S1001	Incorporation	0	-
+filing	S1014	Accounts	0	-
+filing	S1015	Annual return	0	-
+filing	S1042	Accounts	1	-
+filing	S1043	Annual return	1	-
+filing	S1077	Share allotment	2	-
+filing	S1081	Accounts	2	-
+filing	S1081	Accounts	2	duplicate
+filing	S1102	Loan registered	3	-
+filing	S1129	Accounts	3	-
+filing	S1130	Director left	4	-
+filing	S1131	Director joined	4	-
+filing	S1166	Accounts	5	replaced
+filing	S1171	Accounts	5	-
+filing	S1190	Loan repaid	-1	-
+filing	S1204	Accounts	6	-
+filing	S1205	Annual return	6	-
+filing	S1239	Accounts	7	-
+filing	S1266	Accounts	8	-
+finding	1	verify	2023-24 accounts look like they have the wrong unit	₹8.91 lakh	₹8.91 crore
+finding	2	verify	The loan was repaid before it was taken	30 Jun 2019	Date unclear
+finding	3	missing	No accounts for 2020-21	-	-
+finding	4	missing	5 annual returns are missing	-	-
+finding	5	fixed	One date is written differently	29/10/2019	29 Oct 2019
+finding	6	fixed	One filing is listed twice	Listed 2 times	Counted once
+finding	7	fixed	2021-22 accounts were filed twice	₹4.03 crore	₹4.13 crore
+finding	8	fixed	Accounts switch between rupees, lakhs and crores	18,40,000 rupees	₹18.4 lakh
+finding	9	fixed	The list is not in date order	-	-
+finding	10	note	2019-20 accounts came in later than usual	-	-
+finding	11	note	2016-17 was not a full year	-	-
+trace	S1239	2024-10-30	2023-24	lakhs	8.91	0.77	₹8.91 lakh	₹8.91 crore

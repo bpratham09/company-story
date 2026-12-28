@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company story: Tarangini Packaging</title>
+<meta name="description" content="One company’s registrar filings, turned into a story a business owner can read in a minute.">
+<meta name="claude:search" content="A company’s yearly filings told as a short story: a headline, a revenue and profit chart you tap by year, a year-by-year timeline, and a list of the problems found in the data with how each was handled. The reader can open another filings file or try sample files. White cards on a pale grey ground with a plum accent, and corrections shown as struck-through text.">
+<meta property="og:title" content="Company story: Tarangini Packaging">
+<meta property="og:description" content="One company’s registrar filings, turned into a story a business owner can read in a minute.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="data/filings.json" as="fetch" crossorigin>
+<link rel="modulepreload" href="src/ui/app.js">
+<link rel="modulepreload" href="src/ui/dom.js">
+<link rel="modulepreload" href="src/ui/chart.js">
+<link rel="modulepreload" href="src/ui/sections.js">
+<link rel="modulepreload" href="src/engine/index.js">
+<link rel="modulepreload" href="src/engine/parse.js">
+<link rel="modulepreload" href="src/engine/normalise.js">
+<link rel="modulepreload" href="src/engine/clean.js">
+<link rel="modulepreload" href="src/engine/story.js">
+<link rel="modulepreload" href="src/engine/format.js">
+<link rel="modulepreload" href="src/engine/years.js">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the story</a>
+<header class="top">
+  <div class="wrap top-row">
+    <span class="brand"><img src="icon.svg" alt="" width="28" height="28">Company story</span>
+    <nav class="top-nav" id="nav" aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#years">Year by year</a>
+      <a href="#findings">Problems <span id="nav-count" class="count"></span></a>
+      <a href="#filings">Filings</a>
+    </nav>
+    <button class="btn" type="button" id="open-file">Open another file</button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="state wrap loading"><p>Reading the filings…</p></div>
+  <noscript><div class="state wrap"><p>This page needs JavaScript to read the filings file. Please turn it on and reload.</p></div></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Tarangini Packaging Private Limited is a made-up company, and so is every figure. Files you open here are read in your browser and are not sent anywhere.</p>
+  </div>
+</footer>
+
+<dialog id="file-dialog" class="dialog" aria-labelledby="file-title">
+  <form method="dialog" class="dialog-head">
+    <h2 id="file-title">Open another file</h2>
+    <button class="btn quiet" value="close">Close</button>
+  </form>
+  <label class="drop" for="file-input">
+    <strong>Choose a filings file</strong>
+    <span>A .json file, up to 10 MB. It stays on this device.</span>
+    <input type="file" id="file-input" accept=".json,application/json,text/plain">
+  </label>
+  <label class="paste-label" for="paste">Or paste the filings</label>
+  <textarea id="paste" rows="4" spellcheck="false" placeholder='{ "company": "…", "filings": [ … ] }'></textarea>
+  <button class="btn solid" type="button" id="paste-go">Show the story</button>
+  <h3>Or try a sample</h3>
+  <ul class="samples" id="samples"></ul>
+</dialog>
+
+<script type="module" src="src/ui/app.js"></script>
+</body>
+</html>
